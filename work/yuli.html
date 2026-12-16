@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>游戏介绍</title>
+    <style>
+        body { background-color: rgb(243, 238, 254); font-family: sans-serif; }
+        .box { max-width: 600px; margin: 30px auto; padding: 20px; background: white; border: 3px solid rgb(94, 70, 173); border-radius: 14px; }
+        h1 { color: rgb(94, 70, 173); }
+        img { max-width: 100%; border-radius: 10px; }
+        button { padding: 8px 14px; background: rgb(94, 70, 173); color: white; border: 0; border-radius: 4px; cursor: pointer; }
+        .steam-button { display: inline-block; margin: 8px 8px 8px 0; padding: 8px 14px; background: rgb(94, 70, 173); color: white; text-decoration: none; border-radius: 4px; }
+    </style>
+</head>
+<body>
+    <div class="box">
+        <h1>渔力全开</h1>
+        <img src="header.jpg" alt="渔力全开游戏图片">
+        <p>一款多人合作钓鱼游戏。玩家可以出海钓鱼、处理捕获的鱼，再用赚到的钱升级装备</p>
+        <p>自己一个也能玩，但没意思，多叫几个人好玩</p>
+        <a class="steam-button" href="https://store.steampowered.com/app/4001890/How_to_Fish/" target="_blank" rel="noopener">前往 Steam 商店</a>
+        <button onclick="showTip()">小提示</button>
+        <p id="tip">点击按钮查看提示。</p>
+        <a href="zy.html">返回游戏推荐</a>
+    </div>
+    <script>
+        function showTip() {
+            document.getElementById("tip").textContent = "这游戏狙的手感很好";
+        }
+    </script>
+</body>
+</html>
+
+

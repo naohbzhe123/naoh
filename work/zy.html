@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>游戏推荐</title>
+</head>
+<body>
+<style>
+    body{
+        background-color:rgb(243, 238, 254);
+    }
+    .dabiaoti{
+        text-align:center;
+        color:rgb(94, 70, 173);
+    }
+    .biaotizi{color:rgb(94, 70, 173);
+        font-size:30px
+    }
+
+    .bb{
+        display: flex;
+        justify-content: center;
+        gap: 10px;
+        background:white;
+        border:3px solid rgb(94, 70, 173);
+        border-radius:14px;
+        flex-direction: column;
+        width: 400px;
+        
+    }
+
+    .anniu{
+        background-color: rgb(94, 70, 173);
+        color: white;
+        padding: 10px 20px;
+        border: none;
+        border-radius:4px;
+        cursor: pointer;
+        width: 100%;
+    }
+    .cards{
+        display:flex;
+        justify-content:center;
+        align-items:stretch;
+        gap:20px;
+        flex-wrap:wrap;
+    }
+    </style>
+    <div>
+        <h1 class="dabiaoti">联机游戏推荐</h1>
+        <p></P>
+        <div class="cards">
+        <div class="bb">
+    <a href="header_schinese.jpg"><img src="header_schinese.jpg" alt="双人成行" width="400px" style="border-radius:10px; display:block">
+    </a>
+    <h1 class="biaotizi">双人成行</h1>
+    <p>·一款双人合作冒险游戏</p>
+    <button class="anniu" onclick="window.location.href='two.html'">查看详情</button>
+    </div>
+    <div class="bb">
+    <a href="header.jpg"><img src="header.jpg" alt="鱼力全开" width="400px" style="border-radius:10px; display:block">
+    </a>
+    <h1 class="biaotizi">鱼力全开</h1>
+    <p>·一款多人合作游戏</p>
+    <button class="anniu" onclick="window.location.href='yuli.html'">查看详情</button>
+    </div>
+    </div>
+</body>
+
+
+
+
+
+
+

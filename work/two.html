@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>游戏介绍</title>
+    <style>
+        body { background-color: rgb(243, 238, 254); font-family: sans-serif; }
+        .box { max-width: 600px; margin: 30px auto; padding: 20px; background: white; border: 3px solid rgb(94, 70, 173); border-radius: 14px; }
+        h1 { color: rgb(94, 70, 173); }
+        img { max-width: 100%; border-radius: 10px; }
+        button { padding: 8px 14px; background: rgb(94, 70, 173); color: white; border: 0; border-radius: 4px; cursor: pointer; }
+        .steam-button { display: inline-block; margin: 8px 8px 8px 0; padding: 8px 14px; background: rgb(94, 70, 173); color: white; text-decoration: none; border-radius: 4px; }
+    </style>
+</head>
+<body>
+    <div class="box">
+        <h1>双人成行</h1>
+        <img src="header_schinese.jpg" alt="双人成行游戏图片">
+        <p>一款双人合作冒险游戏。玩家分别扮演科迪和小梅，一起探索关卡、解决谜题，并配合完成挑战</p>
+        <p>游戏需要两个人合作，只能两个</p>
+        <a class="steam-button" href="https://store.steampowered.com/app/1426210/ItTakesTwo/" target="_blank" rel="noopener">前往 Steam 商店</a>
+        <button onclick="showTip()">小提示</button>
+        <p id="tip">点击按钮查看提示。</p>
+        <a href="zy.html">返回游戏推荐</a>
+    </div>
+    <script>
+       function showTip() {
+            document.getElementById("tip").textContent = "小提示：动点脑子，别坑队友";
+        }
+    </script>
+</body>
+</html>
+
+
